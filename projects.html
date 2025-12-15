@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Sana Mansuri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="page-transition"></div>
+
+    <nav>
+      <div class="nav__content">
+        <div class="logo"><a href="index.html">Sana Mansuri</a></div>
+        <label for="check" class="checkbox">
+          <i class="ri-menu-line"></i>
+        </label>
+        <input type="checkbox" name="check" id="check" />
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <!-- Dark/Light mode -->
+        <button id="theme-toggle">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <section class="section" style="padding-top: 120px;">
+      <div class="container">
+        <h2 class="section-title"><span>Projects</span></h2>
+        <p class="section-subtitle">Here are some of the projects I’ve worked on recently.</p>
+
+        <!-- Project 1 -->
+        <div class="project-box">
+          <h3>ShopEase E-Commerce Web Application</h3>
+          <img src="img/shop.png" alt="ShopEase E-Commerce Web Application" class="project-img">
+          <button class="about-toggle">Project Details</button>
+          <div class="project-details">
+            <p><strong>Tech Stack:</strong> React.js, Tailwind CSS, Firebase, Razorpay</p>
+            <p><strong>Year:</strong> 2024</p>
+            <ul>
+              <li>Developed a responsive e-commerce site with cart management and product filtering.</li>
+              <li>Integrated secure Razorpay payments and Firebase authentication.</li>
+              <li>Ensured a seamless shopping experience across all devices.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-box">
+          <h3>Unit Converter Tool</h3>
+          <img src="img/unit-converter.jpeg" alt="Unit Converter Tool" class="project-img">
+          <button class="about-toggle">Project Details</button>
+          <div class="project-details">
+            <p><strong>Tech Stack:</strong> Kotlin, Android Studio</p>
+            <p><strong>Year:</strong> 2024</p>
+            <ul>
+              <li>Developed a mobile app to convert units like length, weight, volume, and temperature.</li>
+              <li>Designed an intuitive and easy-to-use interface for all users.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-box">
+          <h3>MDXperts Health Care App</h3>
+          <img src="img/Healthcare.png" alt="MDXperts Health Care App" class="project-img">
+          <button class="about-toggle">Project Details</button>
+          <div class="project-details">
+            <p><strong>Tech Stack:</strong> Java, Firebase, Android Studio</p>
+            <p><strong>Year:</strong> 2024</p>
+            <ul>
+              <li>Developing a healthcare app for doctor appointments, medicine purchases, and reading health articles.</li>
+              <li>Integrated Google login and Firebase for secure user data management.</li>
+              <li>Focus on creating a seamless, secure healthcare experience.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="about-footer">
+      <h2>About Me</h2>
+      <p>
+        Passionate front-end developer crafting experiences that delight users and deliver value.
+      </p>
+      <div class="social-icons">
+        <a href="https://linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://facebook.com"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com"><i class="fab fa-github"></i></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
