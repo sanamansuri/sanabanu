@@ -65,7 +65,7 @@ nav {
   font-weight: 600;
   letter-spacing: 2px;
   padding: 20px 25px;
-  background-color: #249fe0;
+  background-color: #13a1839b;
   border-radius: 80px;
   cursor: pointer;
   transition: 300ms;
@@ -73,7 +73,7 @@ nav {
 }
 
 .download__cv:hover {
-  background-color: var(--primary-color,#3c14cf);
+  background-color: var(--primary-color,#13a1839b);
   color: #fff;
 }
 
@@ -95,7 +95,7 @@ nav {
 .logo a {
   font-size: 24px;
   font-weight: 600;
-  color: #0077b5;
+  color: #13a1839b;
   transition: 300ms;
 }
 .logo a:hover {
@@ -140,6 +140,7 @@ ul li a.active {
 .section {
   background-color: #faf5ff;
   padding-top: 100px;
+  
 }
 
 .section__container {
@@ -157,6 +158,8 @@ ul li a.active {
   flex-direction: column;
   justify-content: center;
 }
+
+
 
 .subtitle {
   letter-spacing: 2px;
@@ -191,7 +194,7 @@ ul li a.active {
   font-weight: 600;
   letter-spacing: 2px;
   padding: 20px 25px;
-  background-color: #249fe0;
+  background-color: #13a1839b;
   border-radius: 80px;
   cursor: pointer;
   transition: 300ms;
@@ -199,18 +202,25 @@ ul li a.active {
 }
 
 .hire__me:hover {
-  background-color: #3c14cf;
+  background-color: #13a1839b;
 }
 
-.image {
-  display: grid;
-  place-items: center;
+/* Round image CSS */
+#home .image img {
+  width: 550px;          /* Image width */
+  height: 550px;         /* Image height */
+  object-fit: cover;     /* Image crop perfectly */
+  border-radius: 50%;    /* Makes image circular */
+  display: block;        /* Optional, remove extra spacing */
+  
 }
-.image img {
-  max-width: 300px; 
-  width: 100%; 
-  height: auto;
-  border-radius: 50%; 
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  #home .image img {
+    width: 220px;
+    height: 220px;
+  }
 }
 
 .container {
@@ -218,6 +228,7 @@ ul li a.active {
   margin: auto;
   padding: 60px 20px;
   text-align: center;
+  
 }
 
 .section-title {
@@ -227,7 +238,7 @@ ul li a.active {
   margin-bottom: 10px;
 }
 .section-title span {
-  color: #39066f;
+  color: #0ea673c9;
 }
 
 .section-subtitle {
@@ -247,7 +258,7 @@ ul li a.active {
 }
 
 .service-box {
-  background-color: #249fe0;
+  background-color: #13a1839b;
   border-radius: 16px;
   padding: 40px 30px;
   width: 350px;
@@ -260,7 +271,7 @@ ul li a.active {
 
 .service-box i {
   font-size: 40px;
-  color: #5235c0;
+  color: #13a1839b;
   margin-bottom: 20px;
 }
 .service-box h3 {
@@ -292,7 +303,7 @@ ul li a.active {
   color: #180505;
 }
 .contact-info strong {
-  color: #249fe0;
+  color: #13a1839b;
 }
 
 .contact-form {
@@ -315,7 +326,7 @@ ul li a.active {
   color: #ccc;
 }
 .contact-form button {
-  background-color: #249fe0;
+  background-color: #13a1839b;
   color: #ffffff;
   padding: 12px 20px;
   border: none;
@@ -324,7 +335,7 @@ ul li a.active {
   cursor: pointer;
 }
 .contact-form button:hover {
-  background-color: #044fb1;
+  background-color: #13a1839b;
 }
 
 .about-footer {
@@ -359,7 +370,7 @@ ul li a.active {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #1581d4;
+  background-color: #13a1839b;
   color: #000;
   width: 40px;
   height: 40px;
